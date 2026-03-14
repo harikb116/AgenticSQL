@@ -1,0 +1,14 @@
+# Schema name (used as identifier in CLI/API)
+name: example_ecommerce
+description: "Sample e-commerce database with users, products, orders"
+
+# Environment variable that holds the connection string for this schema.
+# The actual secret lives in .env — this just references the var name.
+database_url_env: ECOMMERCE_DATABASE_URL
+
+# Safety: only allow SELECT statements against this database.
+read_only: true
+
+# When true, models.py in this folder is used for LLM context.
+# When false (or models.py doesn't exist), the schema is introspected at runtime.
+use_models: true
